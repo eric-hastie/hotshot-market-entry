@@ -1,6 +1,6 @@
 # Should We Start a Trucking Business? A Market-Entry Case Study
 
-*Market research for a family owner-operator expedite/hotshot venture - and what it has to do with enterprise sales.*
+*Market research for a family owner-operator expedite/hotshot venture - probably the most honest project in this portfolio.*
 
 ## The question
 
@@ -27,6 +27,6 @@ I didn't trust any single source, so I triangulated four:
 
 **Reno beat Boise** - broader demand base (multiple anchor industries versus essentially one), denser freight within reach, and better backhaul odds. Boise pencils, but as a second unit, not the base.
 
-## Why this is in a sales portfolio
+## Why I'm sharing this
 
-Strip the trucks out and this is enterprise discovery: qualify the market before committing resources, size the opportunity bottoms-up, pressure-test your own assumptions against practitioners, find the differentiator that lets you avoid competing on price, and tell the stakeholders the honest number - even when it kills your favorite scenario. That's the same motion I run on a territory or an account. The subject matter just happened to have wheels.
+I'll be upfront: hotshot trucking has nothing to do with software sales. This is here because it's the clearest picture I can give you of how I work through a problem I know nothing about - go find the people who actually do it, benchmark against real market data instead of the hype, pressure-test my own model, and hand the stakeholders the honest number (even when it kills the scenario I was rooting for). The family got a real answer instead of an expensive lesson. I'd rather show you that than tell you about it.
